@@ -1,0 +1,6 @@
+{
+  "name": "Manajemen Kehidupan",
+  "description": "Manajemen Kehidupan (Life Management System) — Sistem pengelolaan keuangan, jadwal harian, target akademik, karier, rencana induk hidup, dan sinkronisasi Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
